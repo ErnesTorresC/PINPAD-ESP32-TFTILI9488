@@ -15,3 +15,4 @@ Este proyecto implementa un sistema de control de acceso (pinpad) utilizando una
  Módulo relé para controlar cerradura eléctrica
 
 
+![ILI9486_Ejemplo](https://github.com/ErnesTorresC/PINPAD-ESP32-TFTILI9488/blob/main/ID.jpg?raw=true)
